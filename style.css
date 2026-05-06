@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* MAIN NAV */
+nav {
+  background-color: #1e1e2e;
+  padding: 0 2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+nav a {
+  color: #cdd6f4;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav a:hover {
+  background-color: #313244;
+  color: #cba6f7;
+}
+
+nav a.active {
+  background-color: #cba6f7;
+  color: #1e1e2e;
+}
+
+/* NESTED NAV — style it like a sub-bar */
+nav ~ nav,
+nav + * nav {
+  background-color: #ffffff;
+  height: auto;
+  padding: 0.6rem 2rem;
+  border-bottom: 2px solid #e0e0e0;
+  box-shadow: none;
+  display: flex;
+  gap: 0.5rem;
+}
+
+nav ~ nav a,
+nav + * nav a {
+  color: #666;
+  font-size: 0.88rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: background 0.2s, color 0.2s;
+}
+
+nav ~ nav a:hover,
+nav + * nav a:hover {
+  background-color: #f3eeff;
+  color: #7c3aed;
+}
+
+nav ~ nav a.active,
+nav + * nav a.active {
+  background-color: #7c3aed;
+  color: white;
+}
+
+/* CONTENT */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e1e2e;
+  margin: 2.5rem 2rem 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #4c1d95;
+  margin: 1rem 2rem;
+}
+
+p {
+  color: #6c6f85;
+  font-size: 1rem;
+  line-height: 1.6;
+  margin: 0.5rem 2rem;
+}
